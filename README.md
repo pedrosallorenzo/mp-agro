@@ -27,3 +27,8 @@ O tema gira em torno de uma cooperativa no ramo do agronegócio e que quer estim
 - Imagens de satélite;
 - Tempo real;
 - App pros agrônomos,
+
+# Infraestrutura (Cloud)
+
+Utilizaremos a AWS como provedora de serviços de Cloud;
+As configurações são: - Região: us-east-1 - Users: IAM User (Admin)
