@@ -1,0 +1,16 @@
+services:
+  coop-db:
+    image: postgres:16
+    container_name: coop-db
+    environment:
+      POSTGRES_USER: ${COOP_DB_USER}
+      POSTGRES_PASSWORD: ${COOP_DB_PASSWORD}
+      POSTGRES_DB: cooperativa
+    ports:
+      - "5433:5432"
+    volumes:
+      - coop_data:/var/lib/postgresql/data
+      - ./source_system/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
+
+volumes:
+  coop_data:
